@@ -31,8 +31,8 @@ Prompt – это подсказка об ожидании ввода, кото�
 Чтобы сменить её в cmd, нужно изменить переменную окружения PROMPT:
 
 ```bash
-set PROMPT=$P$G
-set PROMPT=$P$$$S
+setx PROMPT $P$G
+setx PROMPT $P$$$S
 ```
 
 * `$P` Путь к текущей директории
