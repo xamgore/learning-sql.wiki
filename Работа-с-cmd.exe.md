@@ -47,8 +47,8 @@ setx PROMPT $P$$$S
 Первый вариант: переместиться в каталог, где находится приложение, затем запустить его.
 
 ```bash
-$ cd C:\Program Files\PostgreSQL\9.5\bin
-$ C:\Program Files\PostgreSQL\9.5\bin> psql.exe --version
+# ****cd C:\Program Files\PostgreSQL\9.5\bin
+C:\Program Files\PostgreSQL\9.5\bin> psql.exe --version
 psql (PostgreSQL) 9.5.1
 ```
 
@@ -77,3 +77,8 @@ psql (PostgreSQL) 9.5.1
     + Автоматическое `cd ..` (**Ctrl-Alt-U**).
     + Расширение переменных окружения (**Ctrl-Alt-E**).
     + Жми **Alt-H**, чтобы узнать ещё.
+
+
+## Пакетный менеджер `chocolately`
+
+https://github.com/chocolatey/choco/wiki
