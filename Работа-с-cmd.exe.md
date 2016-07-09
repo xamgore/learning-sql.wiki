@@ -82,3 +82,5 @@ psql (PostgreSQL) 9.5.1
 ## Пакетный менеджер `chocolately`
 
 https://github.com/chocolatey/choco/wiki
+
+https://github.com/vladimir-kotikov/clink-completions
